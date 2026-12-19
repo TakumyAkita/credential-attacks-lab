@@ -307,7 +307,7 @@ Este projeto reforçou, na prática, um princípio central da segurança ofensiv
 
 **Matheus Henrique** (TakumyAkita)
 Estudante de Engenharia de Software, com foco em back-end, automação e cibersegurança.
-*(adicione aqui o link do seu GitHub, LinkedIn ou portfólio)*
+(https://github.com/TakumyAkita/credential-attacks-lab)
 
 ---
 
