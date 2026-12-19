@@ -1,4 +1,0 @@
-Arquivos não incluídos neste arquivo zip porque não foram encontrados:
-- outputs/desafio-medusa-dio/images
-
-Para obter um arquivo desta lista, peça ao Claude que o gere novamente na conversa original.
